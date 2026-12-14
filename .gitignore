@@ -1,0 +1,5 @@
+__pycache__/
+.rate_cache.json
+users.json
+users/
+*.tmp
